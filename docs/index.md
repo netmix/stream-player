@@ -9,6 +9,7 @@
 | [FAQ](./FAQ.md) | Frequently Asked Questions |
 | [Options](./Options.md) | Plugin Option Details and Value Filters |
 | [Filters](./Filters.md) | Custom Development Value Filters |
+| [Music Reporting](./Music-Reporting.md) | `[Pro]` Song Logging and Royalty Reports |
 | [Pro](./Pro.md) | Index of Pro Feature Documentation |
 
 
