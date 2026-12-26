@@ -29,6 +29,11 @@ If you are interested in testing cutting edge features in development for this n
 [Track Metadata](./Player.md#pro-track-metadata)
 
 
+### Music Reporting
+
+[Song Logging and Royalty Reports](./Music-Reporting.md)
+
+
 ### Player Blocks / Widgets
 
 [Extra Widget and Shortcode Options](./Player#pro-extra-widget-and-shortcode-options)
